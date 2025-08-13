@@ -1,0 +1,20 @@
+# === FRONTEND ===
+client/node_modules/
+client/build/
+client/dist/
+client/.env
+
+# === BACKEND ===
+backend/node_modules/
+backend/.env
+backend/dist/
+backend/logs/
+backend/tmp/
+
+# === OS-specific files ===
+.DS_Store
+Thumbs.db
+
+# === Editor-specific files ===
+.vscode/
+.idea/

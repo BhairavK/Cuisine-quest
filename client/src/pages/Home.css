@@ -1,0 +1,47 @@
+.home {
+  padding: 2rem;
+  font-family: sans-serif;
+  background-color: #fafafa;
+}
+
+.home-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.search-bar {
+  width: 60%;
+  padding: 10px;
+  margin-top: 1rem;
+  font-size: 1rem;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.featured-section,
+.trending-section {
+  margin: 2rem 0;
+}
+
+.cards,
+.cuisines {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.card {
+  background-color: #fff;
+  padding: 1rem;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  min-width: 150px;
+  text-align: center;
+}
+
+.cuisines span {
+  background-color: #ffe0b2;
+  padding: 0.5rem 1rem;
+  border-radius: 16px;
+  font-weight: bold;
+}
